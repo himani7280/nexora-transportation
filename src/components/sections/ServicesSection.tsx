@@ -112,7 +112,7 @@ export default function ServicesSection({
   return (
     <section
       id={data.sectionId}
-      className="snap-start scroll-mt-14 overflow-x-clip border-y border-neutral-200 bg-neutral-50 pb-8 pt-7 sm:scroll-mt-16 sm:pb-10 sm:pt-8 md:pb-12 md:pt-10 lg:scroll-mt-[68px] lg:pb-16 lg:pt-12"
+      className="scroll-mt-14 overflow-x-clip border-y border-neutral-200 bg-neutral-50 pb-8 pt-7 sm:scroll-mt-16 sm:pb-10 sm:pt-8 md:pb-12 md:pt-10 lg:scroll-mt-[68px] lg:pb-16 lg:pt-12"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         {/* Section heading */}

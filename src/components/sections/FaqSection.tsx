@@ -20,7 +20,7 @@ export default function FaqSection({ variant = "NexoraFaq1" }: FaqSectionProps) 
   return (
     <section
       id={data.sectionId}
-      className="snap-start scroll-mt-14 border-t border-white/10 bg-neutral-950 py-10 text-white sm:scroll-mt-16 sm:py-11 md:py-12 lg:scroll-mt-[68px] lg:py-20"
+      className="scroll-mt-14 border-t border-white/10 bg-neutral-950 py-10 text-white sm:scroll-mt-16 sm:py-11 md:py-12 lg:scroll-mt-[68px] lg:py-20"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="grid items-stretch gap-7 sm:gap-9 lg:grid-cols-12 lg:gap-14">

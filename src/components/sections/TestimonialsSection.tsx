@@ -103,7 +103,7 @@ export default function TestimonialsSection({
     <section
       id={data.sectionId}
       ref={sectionRef}
-      className="snap-start scroll-mt-14 bg-black py-8 text-white sm:scroll-mt-16 sm:py-10 md:py-12 lg:scroll-mt-[68px] lg:py-20"
+      className="scroll-mt-14 bg-black py-8 text-white sm:scroll-mt-16 sm:py-10 md:py-12 lg:scroll-mt-[68px] lg:py-20"
     >
       <div className="mx-auto flex max-w-5xl flex-col items-center px-4 text-center sm:px-6">
         {/* Section heading */}

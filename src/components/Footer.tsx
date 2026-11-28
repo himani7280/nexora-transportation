@@ -51,7 +51,7 @@ export default function Footer({ variant = "NexoraSiteChrome1" }: FooterProps) {
   const dashOffset = RING_CIRCUMFERENCE * (1 - scrollProgress);
 
   return (
-    <footer className="snap-start border-t border-white/10 bg-black text-neutral-400">
+    <footer className="border-t border-white/10 bg-black text-neutral-400">
       <div className="mx-auto max-w-7xl px-4 pb-3.5 pt-8 sm:px-6 sm:pb-4 sm:pt-10 lg:pb-4 lg:pt-11">
         {/* Footer columns */}
         <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 sm:gap-9 lg:flex lg:flex-row lg:items-start lg:justify-between lg:gap-12">

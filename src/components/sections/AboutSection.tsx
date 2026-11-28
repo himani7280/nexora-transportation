@@ -42,7 +42,7 @@ export default function AboutSection({
     <section
       id={data.sectionId}
       ref={sectionRef}
-      className="snap-start scroll-mt-14 bg-white pb-8 pt-10 text-black sm:scroll-mt-16 sm:pb-10 sm:pt-12 md:pb-10 md:pt-12 lg:scroll-mt-[68px] lg:pb-14 lg:pt-16"
+      className="scroll-mt-14 bg-white pb-8 pt-10 text-black sm:scroll-mt-16 sm:pb-10 sm:pt-12 md:pb-10 md:pt-12 lg:scroll-mt-[68px] lg:pb-14 lg:pt-16"
     >
       <div className="mx-auto flex max-w-7xl flex-col items-center px-4 text-center sm:px-6">
         {/* Heading */}

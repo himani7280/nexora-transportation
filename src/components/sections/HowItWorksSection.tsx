@@ -92,7 +92,7 @@ export default function HowItWorksSection({
     <section
       id={data.sectionId}
       ref={sectionRef}
-      className="snap-start scroll-mt-14 overflow-x-clip bg-neutral-50 pb-8 pt-5 sm:scroll-mt-16 sm:pb-10 sm:pt-6 md:pb-12 md:pt-7 lg:scroll-mt-[68px] lg:pb-16 lg:pt-8"
+      className="scroll-mt-14 overflow-x-clip bg-neutral-50 pb-8 pt-5 sm:scroll-mt-16 sm:pb-10 sm:pt-6 md:pb-12 md:pt-7 lg:scroll-mt-[68px] lg:pb-16 lg:pt-8"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         {/* Section heading */}

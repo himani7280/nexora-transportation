@@ -60,7 +60,7 @@ export default function ContactSection({
     <section
       id={data.sectionId}
       ref={sectionRef}
-      className="relative snap-start scroll-mt-14 overflow-hidden border-t border-white/10 bg-black py-10 text-white sm:scroll-mt-16 sm:py-11 md:py-12 lg:scroll-mt-[68px] lg:py-20"
+      className="relative scroll-mt-14 overflow-hidden border-t border-white/10 bg-black py-10 text-white sm:scroll-mt-16 sm:py-11 md:py-12 lg:scroll-mt-[68px] lg:py-20"
     >
       {/* Background visual */}
       <img
