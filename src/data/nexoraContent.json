@@ -1,0 +1,611 @@
+{
+  "Nexora": {
+    "fonts": {
+      "stylesheet": "https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap",
+      "classes": {
+        "heading": "font-['Inter',sans-serif]",
+        "body": "font-['Plus_Jakarta_Sans',system-ui,sans-serif]"
+      },
+      "variables": {
+        "--font-heading": "'Inter', sans-serif",
+        "--font-body": "'Plus Jakarta Sans', system-ui, sans-serif"
+      }
+    },
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "Topbar": "NexoraSiteChrome1",
+          "Navbar": "NexoraSiteChrome1",
+          "Footer": "NexoraSiteChrome1",
+          "Media": "NexoraImages1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "NexoraHomeHero1"
+              },
+              {
+                "key": "About",
+                "component": "NexoraAbout1"
+              },
+              {
+                "key": "Services",
+                "component": "NexoraServices1"
+              },
+              {
+                "key": "WhyChooseUs",
+                "component": "NexoraWhyChooseUs1"
+              },
+              {
+                "key": "Team",
+                "component": "NexoraTeam1"
+              },
+              {
+                "key": "HowItWorks",
+                "component": "NexoraHowItWorks1"
+              },
+              {
+                "key": "Testimonials",
+                "component": "NexoraTestimonials1"
+              },
+              {
+                "key": "Faq",
+                "component": "NexoraFaq1"
+              },
+              {
+                "key": "Contact",
+                "component": "NexoraContact1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "SiteChromeContent": {
+        "variants": {
+          "NexoraSiteChrome1": {
+            "metadata": {
+              "title": "Nexora Logistics & Transportation | Moving Beyond Boundaries",
+              "description": "Precision ocean freight, priority air cargo, intermodal road transport, and smart warehousing engineered for predictable global supply chains."
+            },
+            "brand": {
+              "name": "Nexora Logistics & Transportation",
+              "tagline": "Moving Beyond Boundaries",
+              "phone": "+1 00000 00000",
+              "phoneHref": "tel:+10000000000",
+              "email": "info@xyz.com",
+              "emailHref": "mailto:info@xyz.com",
+              "addressLine1": "450 Harbor Logistics Ave, Suite 400",
+              "addressLine2": "Newark, NJ 07114, USA",
+              "fullAddress": "450 Harbor Logistics Ave, Suite 400, Newark, NJ 07114, USA"
+            },
+            "topbar": {
+              "liveBadge": "24/7 Live Dispatch",
+              "portsCount": 140,
+              "portsSuffix": "+",
+              "portsLabel": "Global Ports"
+            },
+            "header": {
+              "logo": "logo",
+              "logoAlt": "Nexora Logistics & Transportation — Moving Beyond Boundaries",
+              "homeHref": "#home",
+              "navAriaLabel": "Primary Navigation",
+              "mobileNavAriaLabel": "Mobile Navigation Drawer",
+              "toggleMenuAriaLabel": "Toggle menu",
+              "closeMenuAriaLabel": "Close navigation menu",
+              "dispatchPrefix": "24/7 Dispatch:",
+              "navLinks": [
+                {
+                  "id": "nav-home",
+                  "label": "Home",
+                  "href": "#home"
+                },
+                {
+                  "id": "nav-about",
+                  "label": "About",
+                  "href": "#about"
+                },
+                {
+                  "id": "nav-service",
+                  "label": "Service",
+                  "href": "#services"
+                },
+                {
+                  "id": "nav-why",
+                  "label": "Why Choose Us",
+                  "href": "#why-choose-us"
+                },
+                {
+                  "id": "nav-team",
+                  "label": "Our Team",
+                  "href": "#team"
+                },
+                {
+                  "id": "nav-how",
+                  "label": "How It Work",
+                  "href": "#how-it-works"
+                },
+                {
+                  "id": "nav-testimonial",
+                  "label": "Testimonial",
+                  "href": "#testimonials"
+                },
+                {
+                  "id": "nav-faq",
+                  "label": "FAQ",
+                  "href": "#faq"
+                }
+              ],
+              "cta": {
+                "label": "Get a Quote",
+                "href": "#contact"
+              }
+            },
+            "scrollToTop": {
+              "ariaLabel": "Scroll back to top"
+            },
+            "footer": {
+              "logo": "logoFooter",
+              "logoAlt": "Nexora Logistics & Transportation",
+              "quickLinksTitle": "Quick Links",
+              "exploreTitle": "Explore",
+              "contactTitle": "Contact",
+              "quickLinks": [
+                {
+                  "id": "footer-home",
+                  "label": "Home",
+                  "href": "#home"
+                },
+                {
+                  "id": "footer-about",
+                  "label": "About",
+                  "href": "#about"
+                },
+                {
+                  "id": "footer-service",
+                  "label": "Service",
+                  "href": "#services"
+                },
+                {
+                  "id": "footer-why",
+                  "label": "Why Choose Us",
+                  "href": "#why-choose-us"
+                }
+              ],
+              "exploreLinks": [
+                {
+                  "id": "footer-team",
+                  "label": "Our Team",
+                  "href": "#team"
+                },
+                {
+                  "id": "footer-how",
+                  "label": "How It Work",
+                  "href": "#how-it-works"
+                },
+                {
+                  "id": "footer-testimonial",
+                  "label": "Testimonial",
+                  "href": "#testimonials"
+                },
+                {
+                  "id": "footer-faq",
+                  "label": "FAQ",
+                  "href": "#faq"
+                }
+              ],
+              "copyrightCompany": "Nexora Logistics & Transportation. All rights reserved.",
+              "designedByPrefix": "Designed by",
+              "designedByName": "Lestow"
+            }
+          }
+        }
+      },
+      "Media": {
+        "variants": {
+          "NexoraImages1": {
+            "images": {
+              "logo": "/images/nexora-logo-final.webp",
+              "logoFooter": "/images/nexora-logo-footer.webp",
+              "heroRoad": "/images/service-road.webp",
+              "heroAir": "/images/service-air.webp",
+              "heroOcean": "/images/service-ocean.webp",
+              "aboutHub": "/images/about-hub.webp",
+              "serviceOcean": "/images/service-3d-ocean.webp",
+              "serviceAir": "/images/service-3d-air.webp",
+              "serviceRoad": "/images/service-fleet-road.webp",
+              "serviceRail": "/images/service-3d-rail.webp",
+              "serviceVan": "/images/service-3d-van.webp",
+              "serviceBus": "/images/service-3d-bus.webp",
+              "whyFleet": "/images/why-fleet-terminal.webp",
+              "whyDispatch": "/images/why-dispatch-center.webp",
+              "team1": "/images/team-1.webp",
+              "team2": "/images/team-2.webp",
+              "team3": "/images/team-3.webp",
+              "client1": "/images/client-1.webp",
+              "client2": "/images/client-2.webp",
+              "client3": "/images/client-3.webp",
+              "client4": "/images/client-4.webp",
+              "faqHighway": "/images/faq-highway.webp",
+              "contactBg": "/images/contact-transport.webp",
+              "contactFleetBridge": "/images/contact-fleet-bridge.webp"
+            }
+          }
+        }
+      },
+      "Hero": {
+        "variants": {
+          "NexoraHomeHero1": {
+            "sectionId": "home",
+            "ariaLabel": "Nexora Multimodal Transportation Showcase",
+            "prevAriaLabel": "Previous slide",
+            "nextAriaLabel": "Next slide",
+            "autoPlayMs": 5000,
+            "slides": [
+              {
+                "id": "road",
+                "mode": "Road Freight",
+                "image": "heroRoad",
+                "alt": "Nexora heavy-duty freight truck driving on curved elevated highway",
+                "textBefore": "ROAD FREIGHT BUILT FOR ",
+                "textAccent": "SPEED."
+              },
+              {
+                "id": "air",
+                "mode": "Air Cargo",
+                "image": "heroAir",
+                "alt": "Nexora wide-body cargo aircraft loading freight containers at dusk",
+                "textBefore": "PRIORITY AIR CARGO ",
+                "textAccent": "WORLDWIDE."
+              },
+              {
+                "id": "ocean",
+                "mode": "Ocean Freight",
+                "image": "heroOcean",
+                "alt": "Nexora mega container ship sailing across open ocean at golden hour",
+                "textBefore": "OCEAN SHIPPING BEYOND ",
+                "textAccent": "BOUNDARIES."
+              }
+            ]
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "NexoraAbout1": {
+            "sectionId": "about",
+            "eyebrow": "About Nexora Logistics",
+            "titlePlain": "Meet the Movers of",
+            "titleAccent": "Global Trade",
+            "narrativeBefore": "For over eighteen years, Nexora has built bridges across oceans, highways, and skies—turning complex international freight into effortless, predictable motion. From high-bay smart warehouses to GPS-monitored fleets and licensed customs corridors, our purpose is simple: deliver every shipment safely, transparently, and ahead of schedule across",
+            "portsCount": 140,
+            "portsSuffix": "+",
+            "portsConnector": "global ports and",
+            "countriesCount": 62,
+            "countriesLabel": "countries.",
+            "image": "aboutHub",
+            "imageAlt": "Nexora automated logistics warehouse hub and operations leadership",
+            "credential": {
+              "yearsValue": 18,
+              "yearsSuffix": "+",
+              "yearsLabel": "Years Global Trade",
+              "certLabel": "ISO 9001 & IATA Certified"
+            }
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "NexoraServices1": {
+            "sectionId": "services",
+            "eyebrow": "Nexora Transport Solutions",
+            "titlePlain": "Our Logistics",
+            "titleAccent": "Expertise",
+            "items": [
+              {
+                "id": "service-ocean",
+                "index": "01",
+                "title": "Ocean Freight Ship",
+                "image": "serviceOcean",
+                "alt": "3D HD Ocean Freight Container Ship",
+                "icon": "ship"
+              },
+              {
+                "id": "service-air",
+                "index": "02",
+                "title": "Priority Air Cargo",
+                "image": "serviceAir",
+                "alt": "3D HD Priority Air Cargo Freighter Jet",
+                "icon": "plane"
+              },
+              {
+                "id": "service-road",
+                "index": "03",
+                "title": "Road & Fleet Haulage",
+                "image": "serviceRoad",
+                "alt": "HD Highway Heavy-Duty Freight Semi-Truck",
+                "icon": "truck"
+              },
+              {
+                "id": "service-rail",
+                "index": "04",
+                "title": "Rail Freight Express",
+                "image": "serviceRail",
+                "alt": "3D HD Intermodal Freight Cargo Train",
+                "icon": "train"
+              },
+              {
+                "id": "service-van",
+                "index": "05",
+                "title": "Last-Mile Express Van",
+                "image": "serviceVan",
+                "alt": "3D HD Commercial Express Delivery Cargo Van",
+                "icon": "van"
+              },
+              {
+                "id": "service-bus",
+                "index": "06",
+                "title": "Express Coach & Bus Fleet",
+                "image": "serviceBus",
+                "alt": "3D HD Modern Express Coach & Charter Bus",
+                "icon": "bus"
+              }
+            ]
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "NexoraWhyChooseUs1": {
+            "sectionId": "why-choose-us",
+            "titlePlain": "Why",
+            "titleAccent": "Choose Us",
+            "text": "We deliver excellence through expertise, innovation, and unwavering commitment to reliable global logistics and transportation infrastructure.",
+            "topImage": "whyFleet",
+            "topImageAlt": "Nexora red and black heavy freight fleet at dispatch terminal",
+            "bottomImage": "whyDispatch",
+            "bottomImageAlt": "Nexora 24/7 certified transport dispatch and live GPS fleet control center",
+            "stats": [
+              {
+                "id": "stat-experience",
+                "icon": "award",
+                "value": 18,
+                "suffix": "+",
+                "line1Label": "Years",
+                "line2Label": "Experience",
+                "descLine1": "Industry-leading",
+                "descLine2": "expertise"
+              },
+              {
+                "id": "stat-shipments",
+                "icon": "target",
+                "value": 480,
+                "suffix": "K+",
+                "line1Label": "Shipments",
+                "line2Label": "Done",
+                "descLine1": "Proven global",
+                "descLine2": "track record"
+              }
+            ],
+            "features": [
+              {
+                "id": "feature-certified",
+                "icon": "users",
+                "tone": "neutral",
+                "title": "Certified Professionals",
+                "text": "Highly skilled logistics & freight team"
+              },
+              {
+                "id": "feature-support",
+                "icon": "clock",
+                "tone": "red",
+                "title": "24/7 Support",
+                "text": "Always available for live dispatch & tracking"
+              }
+            ]
+          }
+        }
+      },
+      "Team": {
+        "variants": {
+          "NexoraTeam1": {
+            "sectionId": "team",
+            "eyebrow": "Our Team",
+            "titlePlain": "Meet Our",
+            "titleAccent": "Strategists",
+            "members": [
+              {
+                "id": "team-arjun",
+                "name": "Arjun Mehta",
+                "role": "Chief Executive Officer",
+                "image": "team1"
+              },
+              {
+                "id": "team-claire",
+                "name": "Claire Lindqvist",
+                "role": "VP of Global Freight",
+                "image": "team2"
+              },
+              {
+                "id": "team-marcus",
+                "name": "Marcus Vance",
+                "role": "Head of Fleet Operations",
+                "image": "team3"
+              }
+            ]
+          }
+        }
+      },
+      "HowItWorks": {
+        "variants": {
+          "NexoraHowItWorks1": {
+            "sectionId": "how-it-works",
+            "eyebrow": "Nexora Dispatch Process",
+            "titlePlain": "How It",
+            "titleAccent": "Works",
+            "text": "Four seamless freight stages built to carry your cargo from initial booking to verified proof of delivery without delays.",
+            "stepPrefix": "Step",
+            "steps": [
+              {
+                "id": "step-01",
+                "step": "01",
+                "icon": "clipboard",
+                "duration": "Under 10 Minutes",
+                "shortTitle": "Book & Route",
+                "summary": "Share cargo specs, origin, and delivery window. Our routing engine pairs the optimal road, air, or ocean lane with locked-in pricing."
+              },
+              {
+                "id": "step-02",
+                "step": "02",
+                "icon": "package",
+                "duration": "Same-Day Dispatch",
+                "shortTitle": "Pickup & Seal",
+                "summary": "Our uniformed fleet arrives within your loading dock slot, inspects pallet integrity, applies tamper-evident seals, and scans every SKU."
+              },
+              {
+                "id": "step-03",
+                "step": "03",
+                "icon": "globe",
+                "duration": "24/7 Monitored",
+                "shortTitle": "Transit & Customs",
+                "summary": "While your freight moves across highways, skies, or sea lanes, our brokers pre-file customs documentation to eliminate port bottlenecks."
+              },
+              {
+                "id": "step-04",
+                "step": "04",
+                "icon": "filecheck",
+                "duration": "99.4% On-Time SLA",
+                "shortTitle": "Delivered & Verified",
+                "summary": "Cargo reaches the consignee intact and on schedule with timestamped digital signature capture and consolidated invoicing."
+              }
+            ]
+          }
+        }
+      },
+      "Testimonials": {
+        "variants": {
+          "NexoraTestimonials1": {
+            "sectionId": "testimonials",
+            "eyebrow": "Client Testimonials",
+            "titlePlain": "Voices from Our",
+            "titleAccent": "Partners",
+            "autoPlayMs": 4500,
+            "controls": {
+              "prevLabel": "Previous testimonial",
+              "nextLabel": "Next testimonial"
+            },
+            "items": [
+              {
+                "id": "vortex",
+                "name": "Rohan Deshmukh",
+                "role": "VP of Supply Chain",
+                "company": "Vortex Precision Automotive",
+                "industry": "Automotive Manufacturing",
+                "quote": "Switching our cross-border lanes to Nexora cut port dwell time by a third with proactive dispatch alerts.",
+                "avatar": "client1"
+              },
+              {
+                "id": "helios",
+                "name": "Elena Rostova",
+                "role": "Global Distribution Director",
+                "company": "Helios BioPharma",
+                "industry": "Cold-Chain Healthcare",
+                "quote": "Nexora's active air containers and live telemetry delivered 100% temperature-safe shipments across 420 flights.",
+                "avatar": "client2"
+              },
+              {
+                "id": "nordic",
+                "name": "Henrik Solberg",
+                "role": "Head of Operations",
+                "company": "Nordic Home Living",
+                "industry": "Omnichannel Retail",
+                "quote": "Their LCL consolidation lowered our holding costs with fast regional restocks and transparent all-in invoices.",
+                "avatar": "client3"
+              },
+              {
+                "id": "solaris",
+                "name": "Priya Krishnan",
+                "role": "Procurement Lead",
+                "company": "Solaris Energy Systems",
+                "industry": "Renewable Infrastructure",
+                "quote": "Nexora handled our oversized ocean-to-flatbed moves under one roof and hit every single crane delivery window.",
+                "avatar": "client4"
+              }
+            ]
+          }
+        }
+      },
+      "Faq": {
+        "variants": {
+          "NexoraFaq1": {
+            "sectionId": "faq",
+            "title": "FAQ",
+            "titleAccent": ".",
+            "subtitle": "Everything you need to know about transit schedules, international customs brokerage, cargo protection, and transparent freight pricing.",
+            "image": "faqHighway",
+            "imageAlt": "Nexora red suspension bridge and highway transport corridor",
+            "items": [
+              {
+                "id": "faq-1",
+                "question": "How quickly can Nexora arrange pickup after a booking is confirmed?",
+                "answer": "For domestic FTL/LTL road shipments and priority air cargo, we dispatch a vehicle within 2 to 6 hours across major metro corridors. Ocean container bookings typically secure gate-in slots within 24 hours of documentation approval."
+              },
+              {
+                "id": "faq-2",
+                "question": "Can I track multi-leg ocean, air, and road shipments in one dashboard?",
+                "answer": "Yes. Every shipment receives a single Nexora Tracking ID (e.g., NXR-84920) that unifies vessel AIS positioning, flight airway bills, customs milestones, and last-mile truck GPS in one live view."
+              },
+              {
+                "id": "faq-3",
+                "question": "Do you handle international customs clearance and duty documentation?",
+                "answer": "Absolutely. Our licensed customs brokers manage commercial invoices, HS tariff classification, certificates of origin, bonded transit entries, and pre-arrival clearance in over 62 countries."
+              },
+              {
+                "id": "faq-4",
+                "question": "Are fuel surcharges and terminal fees included in your freight quotes?",
+                "answer": "Yes. Nexora issues itemized all-in proposals covering pickup, main carriage, fuel adjustments, terminal handling, and standard brokerage so you never face hidden post-delivery surcharges."
+              }
+            ]
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "NexoraContact1": {
+            "sectionId": "contact",
+            "eyebrow": "Contact",
+            "titlePlain": "Get In",
+            "titleAccent": "Touch",
+            "bgImage": "contactBg",
+            "bgImageAlt": "Nexora global shipping container terminal and logistics hub",
+            "rightImage": "contactFleetBridge",
+            "rightImageAlt": "Nexora red and black freight transport truck crossing highway bridge",
+            "telLabel": "Tel:",
+            "emailLabel": "Email:",
+            "map": {
+              "iframeTitle": "Nexora Logistics Hub — Port Newark, NJ, USA",
+              "embedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=-74.2550%2C40.6000%2C-73.9650%2C40.7400&layer=mapnik&marker=40.6928%2C-74.1518",
+              "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=450+Harbor+Logistics+Ave+Suite+400+Newark+NJ+07114+USA",
+              "addressShort": "450 Harbor Logistics Ave",
+              "cityLine": "Newark, NJ 07114, USA"
+            },
+            "form": {
+              "firstNameLabel": "First name",
+              "lastNameLabel": "Last name",
+              "emailLabel": "Email",
+              "messageLabel": "Message",
+              "messagePlaceholder": "Origin, destination, freight mode, or shipment details...",
+              "submitLabel": "Submit",
+              "successTitle": "Dispatch Request Received",
+              "successText": "Our freight coordinator will respond with your custom route and rate sheet within 15 minutes.",
+              "resetLabel": "Send Another Message"
+            }
+          }
+        }
+      }
+    }
+  }
+}
