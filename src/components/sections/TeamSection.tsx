@@ -62,7 +62,7 @@ export default function TeamSection({
   return (
     <section
       id={data.sectionId}
-      className="scroll-mt-14 bg-neutral-100 pb-8 pt-7 sm:scroll-mt-16 sm:pb-10 sm:pt-8 md:pb-12 md:pt-10 lg:scroll-mt-[68px] lg:pb-16 lg:pt-12"
+      className="scroll-mt-[57px] bg-neutral-100 pb-8 pt-6 sm:scroll-mt-[65px] sm:pb-10 sm:pt-8 md:pb-12 md:pt-9 lg:scroll-mt-[69px] lg:pb-14 lg:pt-10"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         {/* Section heading */}
@@ -71,11 +71,14 @@ export default function TeamSection({
             {data.eyebrow}
           </p>
           <h2
-            className={`mt-2 ${nexoraFonts.classes.heading} text-3xl font-extrabold tracking-tight text-black sm:text-4xl lg:text-5xl`}
+            className={`mt-1 sm:mt-1.5 lg:mt-2 ${nexoraFonts.classes.heading} text-3xl font-extrabold tracking-tight text-black sm:text-4xl lg:text-5xl`}
           >
             {data.titlePlain}{" "}
             <span className="text-red-600">{data.titleAccent}</span>
           </h2>
+          <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-neutral-600 sm:mt-2 sm:text-base lg:mt-3">
+            {data.description}
+          </p>
         </div>
 
         {/* Team cards */}
@@ -118,7 +121,7 @@ export default function TeamSection({
                     >
                       {member.name}
                     </h3>
-                    <p className="mt-1.5 text-sm font-semibold text-red-600">
+                    <p className="mt-0.5 text-sm font-semibold text-red-600 sm:mt-1 lg:mt-1.5">
                       {member.role}
                     </p>
                   </div>

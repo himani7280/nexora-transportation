@@ -8,6 +8,7 @@ import {
   getSiteChrome,
   type SiteChromeVariantKey,
 } from "@/data/nexoraData";
+import { scrollToSection } from "@/utils/scrollToSection";
 
 interface NavbarProps {
   variant?: SiteChromeVariantKey;
@@ -39,7 +40,9 @@ export default function Navbar({ variant = "NexoraSiteChrome1" }: NavbarProps) {
         return;
       }
 
-      const triggerY = y + 150;
+      const headerHeight =
+        document.querySelector("header")?.getBoundingClientRect().height ?? 69;
+      const triggerY = y + headerHeight + 24;
       let current = header.navLinks[0]?.href ?? "#home";
 
       for (const href of trackedHrefs) {
@@ -79,6 +82,10 @@ export default function Navbar({ variant = "NexoraSiteChrome1" }: NavbarProps) {
             {/* Brand logo */}
             <Link
               href={header.homeHref}
+              onClick={(e) => {
+                setActiveHref(header.homeHref);
+                scrollToSection(e, header.homeHref);
+              }}
               className="flex shrink-0 items-center focus:outline-none"
             >
               <img
@@ -96,7 +103,10 @@ export default function Navbar({ variant = "NexoraSiteChrome1" }: NavbarProps) {
                   <li key={item.id}>
                     <a
                       href={item.href}
-                      onClick={() => setActiveHref(item.href)}
+                      onClick={(e) => {
+                        setActiveHref(item.href);
+                        scrollToSection(e, item.href);
+                      }}
                       aria-current={isActive ? "page" : undefined}
                       className={`relative whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-bold transition-colors ${
                         isActive
@@ -125,7 +135,10 @@ export default function Navbar({ variant = "NexoraSiteChrome1" }: NavbarProps) {
                   <li key={item.id}>
                     <a
                       href={item.href}
-                      onClick={() => setActiveHref(item.href)}
+                      onClick={(e) => {
+                        setActiveHref(item.href);
+                        scrollToSection(e, item.href);
+                      }}
                       aria-current={isActive ? "page" : undefined}
                       className={`relative whitespace-nowrap rounded-md px-1.5 py-1.5 text-sm font-bold transition-colors ${
                         isActive
@@ -150,7 +163,10 @@ export default function Navbar({ variant = "NexoraSiteChrome1" }: NavbarProps) {
             <div className="flex shrink-0 items-center gap-2.5">
               <a
                 href={header.cta.href}
-                onClick={() => setActiveHref(header.cta.href)}
+                onClick={(e) => {
+                  setActiveHref(header.cta.href);
+                  scrollToSection(e, header.cta.href);
+                }}
                 className={`group hidden shrink-0 whitespace-nowrap items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-extrabold tracking-wide text-white uppercase shadow-md transition-all sm:inline-flex xl:px-5 xl:py-3 ${
                   activeHref === header.cta.href
                     ? "bg-black shadow-black/20 ring-2 ring-red-600"
@@ -202,7 +218,11 @@ export default function Navbar({ variant = "NexoraSiteChrome1" }: NavbarProps) {
         <div className="flex h-14 items-center justify-between overflow-hidden border-b border-neutral-200 px-4">
           <Link
             href={header.homeHref}
-            onClick={() => setMobileOpen(false)}
+            onClick={(e) => {
+              setActiveHref(header.homeHref);
+              setMobileOpen(false);
+              scrollToSection(e, header.homeHref);
+            }}
             className="flex shrink-0 items-center"
           >
             <img
@@ -230,9 +250,10 @@ export default function Navbar({ variant = "NexoraSiteChrome1" }: NavbarProps) {
                 <li key={item.id}>
                   <a
                     href={item.href}
-                    onClick={() => {
+                    onClick={(e) => {
                       setActiveHref(item.href);
                       setMobileOpen(false);
+                      scrollToSection(e, item.href);
                     }}
                     aria-current={isActive ? "page" : undefined}
                     className={`flex items-center justify-between rounded-lg border-l-2 px-3 py-2.5 text-sm font-bold transition-all ${
@@ -258,7 +279,11 @@ export default function Navbar({ variant = "NexoraSiteChrome1" }: NavbarProps) {
         <div className="flex flex-col gap-2.5 border-t border-neutral-200 bg-neutral-50 px-4 py-4">
           <a
             href={header.cta.href}
-            onClick={() => setMobileOpen(false)}
+            onClick={(e) => {
+              setActiveHref(header.cta.href);
+              setMobileOpen(false);
+              scrollToSection(e, header.cta.href);
+            }}
             className="group flex items-center justify-center gap-1.5 rounded-lg bg-red-600 px-4 py-3 text-sm font-extrabold tracking-wide text-white uppercase shadow-md shadow-red-600/20 transition-all hover:bg-black"
           >
             <span>{header.cta.label}</span>

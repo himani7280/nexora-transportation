@@ -60,42 +60,33 @@ export default function ContactSection({
     <section
       id={data.sectionId}
       ref={sectionRef}
-      className="relative scroll-mt-14 overflow-hidden border-t border-white/10 bg-black py-10 text-white sm:scroll-mt-16 sm:py-11 md:py-12 lg:scroll-mt-[68px] lg:py-20"
+      className="relative scroll-mt-[57px] overflow-hidden border-t border-neutral-200 bg-neutral-50 pb-8 pt-6 text-black sm:scroll-mt-[65px] sm:pb-10 sm:pt-8 md:pb-12 md:pt-9 lg:scroll-mt-[69px] lg:pb-14 lg:pt-10"
     >
-      {/* Background visual */}
-      <img
-        src={getImageUrl(data.bgImage)}
-        alt={data.bgImageAlt}
-        className={`absolute inset-0 h-full w-full object-cover object-center transition-transform duration-[1800ms] ease-out ${
-          visible ? "scale-100" : "scale-110"
-        }`}
-      />
-      <div
-        aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/70 to-black/85"
-      />
-
       <div className="relative z-10 mx-auto max-w-5xl px-4 sm:px-6">
         {/* Heading */}
-        <p className="text-center text-sm font-extrabold tracking-[0.2em] text-red-500 uppercase">
+        <p className="text-center text-sm font-extrabold tracking-[0.2em] text-red-600 uppercase">
           {data.eyebrow}
         </p>
 
         <h2
-          className={`mx-auto mt-4 text-center ${nexoraFonts.classes.heading} text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl`}
+          className={`mx-auto mt-1 sm:mt-2 lg:mt-3 text-center ${nexoraFonts.classes.heading} text-3xl font-extrabold tracking-tight text-black sm:text-4xl lg:text-5xl`}
         >
           {data.titlePlain}{" "}
-          <span className="text-red-500">{data.titleAccent}</span>
+          <span className="text-red-600">{data.titleAccent}</span>
         </h2>
 
+        <p className="mx-auto mt-1.5 max-w-xl text-center text-sm leading-relaxed text-neutral-600 sm:mt-2.5 sm:text-base lg:mt-4">
+          {data.description}
+        </p>
+
         {/* Direct info */}
-        <div className="mt-7 flex flex-col justify-between gap-4 text-sm text-neutral-200 sm:flex-row sm:items-end">
+        <div className="mt-7 flex flex-col justify-between gap-4 text-sm text-neutral-600 sm:flex-row sm:items-end">
           <div className="space-y-1 text-left">
             <p>
               {data.telLabel}{" "}
               <a
                 href={brand.phoneHref}
-                className="font-semibold text-white transition-colors hover:text-red-500"
+                className="font-semibold text-black transition-colors hover:text-red-600"
               >
                 {brand.phone}
               </a>
@@ -104,7 +95,7 @@ export default function ContactSection({
               {data.emailLabel}{" "}
               <a
                 href={brand.emailHref}
-                className="font-semibold text-white transition-colors hover:text-red-500"
+                className="font-semibold text-black transition-colors hover:text-red-600"
               >
                 {brand.email}
               </a>
@@ -112,14 +103,14 @@ export default function ContactSection({
           </div>
 
           <div className="space-y-1 text-left sm:text-right">
-            <p className="font-semibold text-white">{brand.addressLine1}</p>
+            <p className="font-semibold text-black">{brand.addressLine1}</p>
             <p>{brand.addressLine2}</p>
           </div>
         </div>
 
         {/* Form and map card */}
         <div
-          className="mt-7 overflow-hidden bg-white text-black shadow-2xl shadow-black/60 transition-all duration-[1200ms] ease-out"
+          className="mt-7 overflow-hidden border border-neutral-200 bg-white text-black shadow-xl shadow-black/10 transition-all duration-[1200ms] ease-out"
           style={{
             clipPath: visible
               ? "inset(0% 0% 0% 0%)"

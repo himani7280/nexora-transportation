@@ -112,7 +112,7 @@ export default function ServicesSection({
   return (
     <section
       id={data.sectionId}
-      className="scroll-mt-14 overflow-x-clip border-y border-neutral-200 bg-neutral-50 pb-8 pt-7 sm:scroll-mt-16 sm:pb-10 sm:pt-8 md:pb-12 md:pt-10 lg:scroll-mt-[68px] lg:pb-16 lg:pt-12"
+      className="scroll-mt-[57px] overflow-x-clip border-y border-neutral-200 bg-neutral-50 pb-8 pt-6 sm:scroll-mt-[65px] sm:pb-10 sm:pt-8 md:pb-12 md:pt-9 lg:scroll-mt-[69px] lg:pb-14 lg:pt-10"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         {/* Section heading */}
@@ -127,7 +127,7 @@ export default function ServicesSection({
             {data.eyebrow}
           </p>
           <h2
-            className={`mt-3 ${nexoraFonts.classes.heading} text-3xl font-extrabold leading-[1.15] tracking-tight text-black sm:text-4xl lg:text-5xl transition-all duration-1000 ease-out ${
+            className={`mt-1 sm:mt-2 lg:mt-3 ${nexoraFonts.classes.heading} text-3xl font-extrabold leading-[1.15] tracking-tight text-black sm:text-4xl lg:text-5xl transition-all duration-1000 ease-out ${
               headerVisible
                 ? "translate-y-0 opacity-100"
                 : "translate-y-full opacity-0"
@@ -136,6 +136,15 @@ export default function ServicesSection({
             {data.titlePlain}{" "}
             <span className="text-red-600">{data.titleAccent}</span>
           </h2>
+          <p
+            className={`mt-1.5 max-w-2xl text-sm leading-relaxed text-neutral-600 transition-all duration-1000 delay-150 ease-out sm:mt-2 sm:text-base lg:mt-3 ${
+              headerVisible
+                ? "translate-y-0 opacity-100"
+                : "translate-y-6 opacity-0"
+            }`}
+          >
+            {data.description}
+          </p>
         </div>
 
         {/* Mobile and tablet grid */}

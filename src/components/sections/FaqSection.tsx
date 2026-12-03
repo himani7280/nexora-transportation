@@ -20,13 +20,13 @@ export default function FaqSection({ variant = "NexoraFaq1" }: FaqSectionProps) 
   return (
     <section
       id={data.sectionId}
-      className="scroll-mt-14 border-t border-white/10 bg-neutral-950 py-10 text-white sm:scroll-mt-16 sm:py-11 md:py-12 lg:scroll-mt-[68px] lg:py-20"
+      className="scroll-mt-[57px] bg-white pb-8 pt-6 text-black sm:scroll-mt-[65px] sm:pb-10 sm:pt-8 md:pb-12 md:pt-9 lg:scroll-mt-[69px] lg:pb-14 lg:pt-10"
     >
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="grid items-stretch gap-7 sm:gap-9 lg:grid-cols-12 lg:gap-14">
-          {/* Left photo */}
+      <div className="mx-auto max-w-7xl px-4 sm:px-6">
+        <div className="grid items-start gap-7 sm:gap-9 lg:grid-cols-12 lg:gap-14">
+          {/* Left photo — fixed height so toggling FAQ never shifts or resizes it */}
           <div className="lg:col-span-5">
-            <div className="h-[240px] w-full overflow-hidden rounded-none bg-black sm:h-[300px] md:h-[340px] lg:h-full lg:min-h-[540px]">
+            <div className="h-[240px] w-full overflow-hidden rounded-2xl border border-neutral-200 bg-neutral-100 shadow-lg shadow-black/10 sm:h-[300px] md:h-[340px] lg:h-[520px]">
               <img
                 src={getImageUrl(data.image)}
                 alt={data.imageAlt}
@@ -36,15 +36,15 @@ export default function FaqSection({ variant = "NexoraFaq1" }: FaqSectionProps) 
           </div>
 
           {/* Accordion list */}
-          <div className="flex flex-col justify-center lg:col-span-7">
+          <div className="flex flex-col lg:col-span-7">
             <h2
-              className={`${nexoraFonts.classes.heading} text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl`}
+              className={`${nexoraFonts.classes.heading} text-3xl font-extrabold tracking-tight text-black sm:text-4xl lg:text-5xl`}
             >
               {data.title}
               <span className="text-red-600">{data.titleAccent}</span>
             </h2>
 
-            <p className="mt-3 max-w-xl text-sm italic leading-relaxed text-neutral-400">
+            <p className="mt-1.5 max-w-xl text-sm leading-relaxed text-neutral-600 sm:mt-2 sm:text-base lg:mt-3">
               {data.subtitle}
             </p>
 
@@ -57,11 +57,11 @@ export default function FaqSection({ variant = "NexoraFaq1" }: FaqSectionProps) 
                       type="button"
                       aria-expanded={isOpen}
                       onClick={() => setOpenId(isOpen ? "" : item.id)}
-                      className="flex w-full cursor-pointer items-center justify-between gap-4 border-b border-white/15 py-3.5 text-left transition-colors hover:text-red-500 sm:py-4 lg:py-5"
+                      className="flex w-full cursor-pointer items-center justify-between gap-4 border-b border-neutral-200 py-3.5 text-left transition-colors hover:text-red-600 sm:py-4 lg:py-5"
                     >
                       <span
                         className={`text-sm font-bold sm:text-base ${
-                          isOpen ? "text-white" : "text-neutral-200"
+                          isOpen ? "text-red-600" : "text-black"
                         }`}
                       >
                         {item.question}
@@ -69,14 +69,14 @@ export default function FaqSection({ variant = "NexoraFaq1" }: FaqSectionProps) 
                       <ChevronDown
                         className={`h-5 w-5 shrink-0 transition-transform duration-300 ${
                           isOpen
-                            ? "rotate-180 text-red-500"
-                            : "text-neutral-400"
+                            ? "rotate-180 text-red-600"
+                            : "text-neutral-500"
                         }`}
                       />
                     </button>
 
                     {isOpen && (
-                      <div className="py-4 pr-4 text-sm leading-7 text-neutral-400 sm:py-5 lg:py-7">
+                      <div className="py-4 pr-4 text-sm leading-7 text-neutral-600 sm:py-5 lg:py-7">
                         {item.answer}
                       </div>
                     )}

@@ -31,32 +31,32 @@ interface StepStyle {
 
 const STEP_STYLES: StepStyle[] = [
   {
-    cardBg: "bg-red-600 text-white",
+    cardBg: "bg-red-600 text-white shadow-lg shadow-red-600/15",
     iconColor: "text-white",
     subColor: "text-red-100",
     titleColor: "text-white",
     bodyColor: "text-red-50/90",
   },
   {
-    cardBg: "bg-white text-black border border-neutral-200",
+    cardBg: "bg-white text-black border border-neutral-200 shadow-sm",
     iconColor: "text-red-600",
     subColor: "text-neutral-500",
     titleColor: "text-black",
     bodyColor: "text-neutral-600",
   },
   {
-    cardBg: "bg-neutral-800 text-white",
-    iconColor: "text-red-500",
-    subColor: "text-neutral-300",
+    cardBg: "bg-red-600 text-white shadow-lg shadow-red-600/15",
+    iconColor: "text-white",
+    subColor: "text-red-100",
     titleColor: "text-white",
-    bodyColor: "text-neutral-300",
+    bodyColor: "text-red-50/90",
   },
   {
-    cardBg: "bg-black text-white",
-    iconColor: "text-red-500",
-    subColor: "text-neutral-400",
-    titleColor: "text-white",
-    bodyColor: "text-neutral-300",
+    cardBg: "bg-white text-black border border-neutral-200 shadow-sm",
+    iconColor: "text-red-600",
+    subColor: "text-neutral-500",
+    titleColor: "text-black",
+    bodyColor: "text-neutral-600",
   },
 ];
 
@@ -92,7 +92,7 @@ export default function HowItWorksSection({
     <section
       id={data.sectionId}
       ref={sectionRef}
-      className="scroll-mt-14 overflow-x-clip bg-neutral-50 pb-8 pt-5 sm:scroll-mt-16 sm:pb-10 sm:pt-6 md:pb-12 md:pt-7 lg:scroll-mt-[68px] lg:pb-16 lg:pt-8"
+      className="scroll-mt-[57px] overflow-x-clip bg-neutral-50 pb-8 pt-6 sm:scroll-mt-[65px] sm:pb-10 sm:pt-8 md:pb-12 md:pt-9 lg:scroll-mt-[69px] lg:pb-14 lg:pt-10"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         {/* Section heading */}
@@ -110,7 +110,7 @@ export default function HowItWorksSection({
               {data.eyebrow}
             </p>
             <h2
-              className={`mt-3 ${nexoraFonts.classes.heading} text-3xl font-extrabold tracking-tight text-black sm:text-4xl lg:text-5xl`}
+              className={`mt-1 sm:mt-2 lg:mt-3 ${nexoraFonts.classes.heading} text-3xl font-extrabold tracking-tight text-black sm:text-4xl lg:text-5xl`}
             >
               {data.titlePlain}{" "}
               <span className="text-red-600">{data.titleAccent}</span>
@@ -118,7 +118,7 @@ export default function HowItWorksSection({
           </div>
 
           <p
-            className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-neutral-600 transition-all duration-1000 ease-in-out sm:text-base"
+            className="mx-auto mt-1.5 max-w-xl text-sm leading-relaxed text-neutral-600 transition-all duration-1000 ease-in-out sm:mt-2.5 sm:text-base lg:mt-4"
             style={{
               clipPath: visible
                 ? "inset(0% 0% 0% 0%)"
@@ -164,19 +164,19 @@ export default function HowItWorksSection({
                 </div>
 
                 <p
-                  className={`mt-7 text-sm font-semibold italic tracking-wider ${style.subColor}`}
+                  className={`mt-4 text-sm font-semibold italic tracking-wider sm:mt-5 lg:mt-7 ${style.subColor}`}
                 >
                   {data.stepPrefix} {item.step} &mdash; {item.duration}
                 </p>
 
                 <h3
-                  className={`mt-3 ${nexoraFonts.classes.heading} text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl ${style.titleColor}`}
+                  className={`mt-1 sm:mt-2 lg:mt-3 ${nexoraFonts.classes.heading} text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl ${style.titleColor}`}
                 >
                   {item.shortTitle}
                 </h3>
 
                 <p
-                  className={`mt-5 max-w-[270px] text-sm leading-relaxed ${style.bodyColor}`}
+                  className={`mt-2 max-w-[270px] text-sm leading-relaxed sm:mt-3 lg:mt-5 ${style.bodyColor}`}
                 >
                   {item.summary}
                 </p>

@@ -37,7 +37,7 @@ export default function WhyChooseUsSection({
   return (
     <section
       id={data.sectionId}
-      className="scroll-mt-14 bg-white pb-8 pt-7 sm:scroll-mt-16 sm:pb-10 sm:pt-8 md:pb-12 md:pt-10 lg:scroll-mt-[68px] lg:pb-16 lg:pt-12"
+      className="scroll-mt-[57px] bg-white pb-8 pt-6 sm:scroll-mt-[65px] sm:pb-10 sm:pt-8 md:pb-12 md:pt-9 lg:scroll-mt-[69px] lg:pb-14 lg:pt-10"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <div className="grid items-center gap-7 sm:gap-10 lg:grid-cols-12 lg:gap-16">
@@ -54,7 +54,7 @@ export default function WhyChooseUsSection({
 
             {/* Experience stat */}
             <div className="group flex flex-col items-start gap-2.5 rounded-2xl bg-neutral-50/90 p-3 sm:flex-row sm:gap-3.5 sm:p-5">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-red-50 text-red-600 transition-transform duration-700 group-hover:rotate-[360deg] sm:h-11 sm:w-11">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-red-600 text-white shadow-md shadow-red-600/20 transition-all duration-700 group-hover:rotate-[360deg] group-hover:bg-black sm:h-11 sm:w-11">
                 <TopStatIcon className="h-5 w-5" />
               </div>
               <div className="min-w-0">
@@ -74,7 +74,7 @@ export default function WhyChooseUsSection({
 
             {/* Shipments stat */}
             <div className="group flex flex-col items-start gap-2.5 rounded-2xl bg-neutral-50/90 p-3 sm:flex-row sm:gap-3.5 sm:p-5">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-red-50 text-red-600 transition-transform duration-700 group-hover:rotate-[360deg] sm:h-11 sm:w-11">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-red-600 text-white shadow-md shadow-red-600/20 transition-all duration-700 group-hover:rotate-[360deg] group-hover:bg-black sm:h-11 sm:w-11">
                 <BottomStatIcon className="h-5 w-5" />
               </div>
               <div className="min-w-0">
@@ -114,7 +114,7 @@ export default function WhyChooseUsSection({
               <span className="text-red-600">{data.titleAccent}</span>
             </h2>
 
-            <p className="mt-5 max-w-lg text-base leading-relaxed text-neutral-600">
+            <p className="mt-2 max-w-lg text-base leading-relaxed text-neutral-600 sm:mt-3 lg:mt-5">
               {data.text}
             </p>
 

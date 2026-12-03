@@ -199,7 +199,8 @@
               ],
               "copyrightCompany": "Nexora Logistics & Transportation. All rights reserved.",
               "designedByPrefix": "Designed by",
-              "designedByName": "Lestow"
+              "designedByName": "Lestow",
+              "designedByUrl": "https://lestow.com"
             }
           }
         }
@@ -214,6 +215,8 @@
               "heroAir": "/images/service-air.webp",
               "heroOcean": "/images/service-ocean.webp",
               "aboutHub": "/images/about-hub.webp",
+              "aboutPortEditorial": "/images/about-port-editorial.jpg",
+              "aboutOpsEditorial": "/images/about-ops-editorial.jpg",
               "serviceOcean": "/images/service-3d-ocean.webp",
               "serviceAir": "/images/service-3d-air.webp",
               "serviceRoad": "/images/service-fleet-road.webp",
@@ -280,14 +283,21 @@
             "eyebrow": "About Nexora Logistics",
             "titlePlain": "Meet the Movers of",
             "titleAccent": "Global Trade",
+            "subtitle": "Connecting global commerce through precision multimodal freight, smart warehousing, and seamless customs corridors.",
             "narrativeBefore": "For over eighteen years, Nexora has built bridges across oceans, highways, and skies—turning complex international freight into effortless, predictable motion. From high-bay smart warehouses to GPS-monitored fleets and licensed customs corridors, our purpose is simple: deliver every shipment safely, transparently, and ahead of schedule across",
             "portsCount": 140,
             "portsSuffix": "+",
             "portsConnector": "global ports and",
             "countriesCount": 62,
             "countriesLabel": "countries.",
-            "image": "aboutHub",
-            "imageAlt": "Nexora automated logistics warehouse hub and operations leadership",
+            "image": "aboutOpsEditorial",
+            "imageAlt": "Nexora logistics operations director inside glass-and-steel freight hub with crimson fleet truck",
+            "secondaryImage": "aboutPortEditorial",
+            "secondaryImageAlt": "Nexora crimson port gantry cranes and ocean container ship at golden hour",
+            "cta": {
+              "label": "Explore More",
+              "href": "#services"
+            },
             "credential": {
               "yearsValue": 18,
               "yearsSuffix": "+",
@@ -304,6 +314,7 @@
             "eyebrow": "Nexora Transport Solutions",
             "titlePlain": "Our Logistics",
             "titleAccent": "Expertise",
+            "description": "End-to-end multimodal freight solutions across ocean, air, road, and rail engineered to keep your supply chain moving on schedule.",
             "items": [
               {
                 "id": "service-ocean",
@@ -394,7 +405,7 @@
               {
                 "id": "feature-certified",
                 "icon": "users",
-                "tone": "neutral",
+                "tone": "red",
                 "title": "Certified Professionals",
                 "text": "Highly skilled logistics & freight team"
               },
@@ -416,6 +427,7 @@
             "eyebrow": "Our Team",
             "titlePlain": "Meet Our",
             "titleAccent": "Strategists",
+            "description": "Seasoned logistics leaders orchestrating reliable global freight corridors, fleet safety, and precision supply chain execution.",
             "members": [
               {
                 "id": "team-arjun",
@@ -492,6 +504,7 @@
             "eyebrow": "Client Testimonials",
             "titlePlain": "Voices from Our",
             "titleAccent": "Partners",
+            "description": "Trusted by global manufacturers, retailers, and healthcare leaders to deliver mission-critical cargo safely and on time.",
             "autoPlayMs": 4500,
             "controls": {
               "prevLabel": "Previous testimonial",
@@ -579,6 +592,7 @@
             "eyebrow": "Contact",
             "titlePlain": "Get In",
             "titleAccent": "Touch",
+            "description": "Request a customized freight quote or connect directly with our 24/7 dispatch desk for immediate routing support.",
             "bgImage": "contactBg",
             "bgImageAlt": "Nexora global shipping container terminal and logistics hub",
             "rightImage": "contactFleetBridge",

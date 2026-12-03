@@ -44,7 +44,7 @@ export default function HeroSection({
     <section
       id={data.sectionId}
       aria-label={data.ariaLabel}
-      className="relative scroll-mt-14 h-[44vh] min-h-[300px] max-h-[380px] w-full overflow-hidden bg-black sm:scroll-mt-16 sm:h-[56vh] sm:min-h-[370px] sm:max-h-[480px] md:h-[62vh] md:min-h-[430px] md:max-h-[560px] lg:scroll-mt-[68px] lg:h-[calc(100dvh+14px)] lg:min-h-[600px] lg:max-h-[800px]"
+      className="relative scroll-mt-32 h-[44vh] min-h-[300px] max-h-[380px] w-full overflow-hidden bg-black sm:h-[56vh] sm:min-h-[370px] sm:max-h-[480px] md:h-[62vh] md:min-h-[430px] md:max-h-[560px] lg:h-[calc(100dvh+14px)] lg:min-h-[600px] lg:max-h-[800px]"
     >
       {/* Carousel slides */}
       {slides.map((slide, idx) => {

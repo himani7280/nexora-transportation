@@ -103,7 +103,7 @@ export default function TestimonialsSection({
     <section
       id={data.sectionId}
       ref={sectionRef}
-      className="scroll-mt-14 bg-black py-8 text-white sm:scroll-mt-16 sm:py-10 md:py-12 lg:scroll-mt-[68px] lg:py-20"
+      className="scroll-mt-[57px] bg-black pb-8 pt-6 text-white sm:scroll-mt-[65px] sm:pb-10 sm:pt-8 md:pb-12 md:pt-9 lg:scroll-mt-[69px] lg:pb-14 lg:pt-10"
     >
       <div className="mx-auto flex max-w-5xl flex-col items-center px-4 text-center sm:px-6">
         {/* Section heading */}
@@ -121,11 +121,14 @@ export default function TestimonialsSection({
             {data.eyebrow}
           </p>
           <h2
-            className={`mt-3 ${nexoraFonts.classes.heading} text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl`}
+            className={`mt-1 sm:mt-2 lg:mt-3 ${nexoraFonts.classes.heading} text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl`}
           >
             {data.titlePlain}{" "}
             <span className="text-red-600">{data.titleAccent}</span>
           </h2>
+          <p className="mx-auto mt-1.5 max-w-xl text-sm leading-relaxed text-neutral-400 sm:mt-2.5 sm:text-base lg:mt-4">
+            {data.description}
+          </p>
         </div>
 
         {/* Arched carousel */}

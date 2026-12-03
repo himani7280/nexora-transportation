@@ -9,6 +9,7 @@ import {
   nexoraFonts,
   type SiteChromeVariantKey,
 } from "@/data/nexoraData";
+import { scrollToSection } from "@/utils/scrollToSection";
 
 const RING_RADIUS = 17;
 const RING_CIRCUMFERENCE = 2 * Math.PI * RING_RADIUS;
@@ -54,11 +55,12 @@ export default function Footer({ variant = "NexoraSiteChrome1" }: FooterProps) {
     <footer className="border-t border-white/10 bg-black text-neutral-400">
       <div className="mx-auto max-w-7xl px-4 pb-3.5 pt-8 sm:px-6 sm:pb-4 sm:pt-10 lg:pb-4 lg:pt-11">
         {/* Footer columns */}
-        <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 sm:gap-9 lg:flex lg:flex-row lg:items-start lg:justify-between lg:gap-12">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-7 sm:grid-cols-2 sm:gap-9 lg:flex lg:flex-row lg:items-start lg:justify-between lg:gap-12">
           {/* Brand logo */}
-          <div className="flex shrink-0 flex-col items-start justify-start">
+          <div className="col-span-2 flex shrink-0 flex-col items-start justify-start sm:col-span-1">
             <Link
               href={header.homeHref}
+              onClick={(e) => scrollToSection(e, header.homeHref)}
               className="inline-flex shrink-0 items-center transition-transform duration-500 hover:-rotate-2"
             >
               <img
@@ -70,7 +72,7 @@ export default function Footer({ variant = "NexoraSiteChrome1" }: FooterProps) {
           </div>
 
           {/* Quick links */}
-          <div className="shrink-0">
+          <div className="min-w-0 shrink-0">
             <h3
               className={`${nexoraFonts.classes.heading} text-sm font-extrabold tracking-[0.16em] text-red-500 uppercase`}
             >
@@ -81,6 +83,7 @@ export default function Footer({ variant = "NexoraSiteChrome1" }: FooterProps) {
                 <li key={item.id}>
                   <a
                     href={item.href}
+                    onClick={(e) => scrollToSection(e, item.href)}
                     className="transition-colors hover:text-red-500"
                   >
                     {item.label}
@@ -91,7 +94,7 @@ export default function Footer({ variant = "NexoraSiteChrome1" }: FooterProps) {
           </div>
 
           {/* Explore links */}
-          <div className="shrink-0">
+          <div className="min-w-0 shrink-0">
             <h3
               className={`${nexoraFonts.classes.heading} text-sm font-extrabold tracking-[0.16em] text-red-500 uppercase`}
             >
@@ -102,6 +105,7 @@ export default function Footer({ variant = "NexoraSiteChrome1" }: FooterProps) {
                 <li key={item.id}>
                   <a
                     href={item.href}
+                    onClick={(e) => scrollToSection(e, item.href)}
                     className="transition-colors hover:text-red-500"
                   >
                     {item.label}
@@ -112,7 +116,7 @@ export default function Footer({ variant = "NexoraSiteChrome1" }: FooterProps) {
           </div>
 
           {/* Contact details */}
-          <div className="lg:max-w-[270px]">
+          <div className="col-span-2 sm:col-span-1 lg:max-w-[270px]">
             <h3
               className={`${nexoraFonts.classes.heading} text-sm font-extrabold tracking-[0.16em] text-red-500 uppercase`}
             >
@@ -146,9 +150,14 @@ export default function Footer({ variant = "NexoraSiteChrome1" }: FooterProps) {
           <p>
             Copyright &copy; {new Date().getFullYear()} {footer.copyrightCompany}{" "}
             &bull; {footer.designedByPrefix}{" "}
-            <span className="font-bold text-red-500">
+            <a
+              href={footer.designedByUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-bold text-red-500 transition-colors hover:text-red-400 hover:underline"
+            >
               {footer.designedByName}
-            </span>
+            </a>
           </p>
 
           {/* Scroll to top dial */}
